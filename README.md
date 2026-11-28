@@ -1,8 +1,10 @@
+
 <p align="center">
   <img src="./assets/naveen-github-banner.png"
        width="100%"
        alt="K. Naveen Guptha - Python Developer and AI/ML Enthusiast"/>
 </p>
+
 # 👋 Hey, I'm Naveen Guptha!
 
 ### Python Developer | AI & Machine Learning Enthusiast | Building with Data & AI 🚀
