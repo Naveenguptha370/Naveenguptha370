@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/github-banner.svg" width="100%" alt="K. Naveen Guptha - AI and ML Developer Banner"/>
+</p>
+
 # 👋 Hey, I'm Naveen Guptha!
 
 ### Python Developer | AI & Machine Learning Enthusiast | Building with Data & AI 🚀
