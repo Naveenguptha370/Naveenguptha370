@@ -1,91 +1,156 @@
-# 👋 Hi, I'm K. Naveen Guptha
+# 👋 Hey, I'm Naveen Guptha!
 
-### 🚀 Python Developer | AI & ML Enthusiast | Data Science Learner
+### Python Developer | AI & Machine Learning Enthusiast | Building with Data & AI 🚀
 
-I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning, passionate about building intelligent applications and solving real-world problems through technology.
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&width=550&lines=Turning+Ideas+Into+Intelligent+Solutions;Python+%7C+Machine+Learning+%7C+Data+Science;Exploring+the+Future+of+Generative+AI" alt="Typing SVG" />
+</p>
 
-I enjoy exploring AI, Machine Learning, Generative AI, and Python development while continuously improving my technical and problem-solving skills.
+I'm a Computer Science student specializing in **Artificial Intelligence and Machine Learning**, with a passion for Python development, Data Science, and building practical AI-powered applications.
 
----
+Currently working as a **Python Developer at ElevateIQ**, exploring new technologies and developing my skills through hands-on projects.
 
-## 💫 About Me
-
-- 🔭 Currently working on **AI/ML Projects, Generative AI Applications, and Python Development**
-- 👯 Looking to collaborate on **Open-Source Projects, AI/ML, Data Science, and Python Applications**
-- 🌱 Currently learning **Generative AI, LLMs, RAG, Deep Learning, and FastAPI**
-- 🤝 Interested in exploring **Real-World AI Solutions and Innovative Technologies**
-- 💬 Ask me about **Python, SQL, Machine Learning, Data Science, and Generative AI**
-- 🎯 Goal: To become a skilled AI/ML Engineer and build impactful technology solutions.
-- ⚡ Fun fact: I believe every real-world problem is an opportunity to build something innovative with technology!
+I believe in learning by building, experimenting, and turning ideas into working solutions.
 
 ---
 
-## 🌐 Connect With Me
+## 🧑‍💻 A Little About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naveenguptha11302/)
-
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kolisettinaveenguptha/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kolisettinaveen370@gmail.com)
-
----
-
-## 💻 Tech Stack
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-
-### Data Science & Machine Learning
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-
-### Data Visualization & Analytics
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-### Databases & Developer Tools
-![Microsoft SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+- 💼 Python Developer — ElevateIQ
+- 🎓 B.Tech Computer Science (AI & ML)
+- 🔭 Building AI/ML projects and intelligent applications
+- 🌱 Exploring Generative AI, LLMs, RAG, and Deep Learning
+- 💡 Interested in Data Science, Machine Learning, and Python Development
+- 🤝 Open to meaningful collaborations and open-source contributions
+- 🎯 Goal: Build technology that solves real-world problems
+- ⚡ Fun fact: I enjoy turning complex ideas into simple solutions!
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
-![](https://github-readme-stats.vercel.app/api?username=Naveenguptha370&theme=aura_dark&hide_border=true&include_all_commits=true&count_private=true)
+Here are some projects from my GitHub workspace.
 
-![](https://streak-stats.demolab.com/?user=Naveenguptha370&theme=aura_dark&hide_border=true)
+<table>
+<tr>
+<td width="50%">
+<h3>♻️ Waste Detection Model</h3>
+<p>Machine learning project focused on waste detection.</p>
+<a href="https://github.com/Naveenguptha370/Waste-Detection-Model">View Repository →</a>
+</td>
+<td width="50%">
+<h3>🤖 Mood Based AI Agent</h3>
+<p>Python-based AI agent project.</p>
+<a href="https://github.com/Naveenguptha370/Moodbased-Ai-Agent">View Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🎓 Tutor</h3>
+<p>Python development project.</p>
+<a href="https://github.com/Naveenguptha370/tutor">View Repository →</a>
+</td>
+<td width="50%">
+<h3>🛡️ ExamGuard Platform</h3>
+<p>Python-based project.</p>
+<a href="https://github.com/Naveenguptha370/examguard_platform">View Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🍽️ CanteenX</h3>
+<p>JavaScript-based project.</p>
+<a href="https://github.com/Naveenguptha370/Canteenx">View Repository →</a>
+</td>
+<td width="50%">
+<h3>🎮 Open Theft Auto</h3>
+<p>Godot-based open-world game project (fork).</p>
+<a href="https://github.com/Naveenguptha370/open-theft-auto">View Repository →</a>
+</td>
+</tr>
+</table>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Naveenguptha370&theme=aura_dark&hide_border=true&layout=compact)
+---
+
+## 🛠️ Technologies & Tools
+
+**Programming**
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+
+**Data Science & Machine Learning**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+
+**Data Visualization**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Currently Exploring**
+
+`Generative AI` · `LLMs` · `RAG` · `FastAPI` · `Deep Learning`
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Naveenguptha370&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=Naveenguptha370&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveenguptha370&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-![](https://github-profile-trophy.vercel.app/?username=Naveenguptha370&theme=darkhub&no-frame=true&no-bg=true&margin-w=4)
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Naveenguptha370&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" />
+</p>
 
 ---
 
-## ✍️ Developer Quote
+## 🤝 Let's Connect!
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<p align="center">
+  <a href="https://www.linkedin.com/in/naveenguptha11302/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://www.instagram.com/kolisettinaveenguptha/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:kolisettinaveen370@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
----
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+</p>
 
-## 🔝 Top Contributed Repositories
+<p align="center">
+  ⭐ Thanks for visiting my profile! Explore my repositories and let's build something amazing together.
+</p>
 
-![](https://github-contributor-stats.vercel.app/api?username=Naveenguptha370&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=Naveenguptha370&label=Profile%20Views&color=green&style=flat)
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Naveenguptha370&label=Profile%20Views&color=58A6FF&style=flat" />
+</p>
